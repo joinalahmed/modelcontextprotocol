@@ -627,7 +627,7 @@
                     "additionalProperties": {
                         "type": [
                             "string",
-                            "integer",
+                            "number",
                             "boolean"
                         ]
                     },

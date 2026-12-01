@@ -1552,6 +1552,9 @@ export interface ElicitResult extends Result {
   /**
    * The submitted form data, only present when action is "accept".
    * Contains values matching the requested schema.
+   *
+   * @TJS-type object
+   * @additionalProperties { "type": ["string", "number", "boolean"] }
    */
   content?: { [key: string]: string | number | boolean };
 }

@@ -2481,6 +2481,14 @@ export interface ElicitResult extends Result {
    * The submitted form data, only present when action is "accept" and mode was "form".
    * Contains values matching the requested schema.
    * Omitted for out-of-band mode responses.
+   *
+   * @TJS-type object
+   * @additionalProperties {
+   *   "anyOf": [
+   *     { "type": "array", "items": { "type": "string" } },
+   *     { "type": ["string", "number", "boolean"] }
+   *   ]
+   * }
    */
   content?: { [key: string]: string | number | boolean | string[] };
 }
