@@ -1,15 +1,20 @@
 /* JSON types */
 
 /**
+ * @TJS-type ["string", "number", "boolean", "null", "object", "array"]
  * @category Common Types
  */
 export type JSONValue =
   string | number | boolean | null | JSONObject | JSONArray;
 
+// Declared as an interface so that the generated JSON schema keeps referring to
+// `JSONObject` by `$ref` now that `JSONValue` no longer expands to it.
 /**
  * @category Common Types
  */
-export type JSONObject = { [key: string]: JSONValue };
+export interface JSONObject {
+  [key: string]: JSONValue;
+}
 
 /**
  * @category Common Types

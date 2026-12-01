@@ -1554,23 +1554,13 @@
             "type": "object"
         },
         "JSONValue": {
-            "anyOf": [
-                {
-                    "$ref": "#/$defs/JSONObject"
-                },
-                {
-                    "items": {
-                        "$ref": "#/$defs/JSONValue"
-                    },
-                    "type": "array"
-                },
-                {
-                    "type": [
-                        "string",
-                        "integer",
-                        "boolean"
-                    ]
-                }
+            "type": [
+                "string",
+                "number",
+                "boolean",
+                "null",
+                "object",
+                "array"
             ]
         },
         "LegacyTitledEnumSchema": {
